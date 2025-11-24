@@ -1,0 +1,39 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.Amarelo1 {
+  color: #febe01;
+}
+.Amarelo2 {
+  color: #332200;
+}
+.titulo{
+    text-align: center;
+}
+.card{
+    background-color: #111;
+    color: white;
+    padding: 30px;
+    border-radius: 4px;
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+p{
+    color:#b2b2b2;
+}
+span{
+     color: #febe01;
+}
+a{
+    background-color: #febe01;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+    color: #332200;
+    border-radius: 4px;
+}
+a:hover{
+    background-color: #f1a409;
+}
